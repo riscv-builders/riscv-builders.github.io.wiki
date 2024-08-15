@@ -1,7 +1,4 @@
-RISC-V builder use podman for isolation and task schedule.
-
-### Apply for ssh public key
-https://github.com/riscv-builders/riscv-builders.github.io/discussions/categories/contribute-builder
+RISC-V builder use podman(container) for isolation and task schedule.
 
 ### Host builder setup
 We recommend Ubuntu (> 24.04) on host builder.
