@@ -23,5 +23,5 @@ systemctl --user enable --now podman.socket
 ```
 Reference: [podman remote client](https://github.com/containers/podman/blob/main/docs/tutorials/remote_client.md)
 
-### Import ssh-key from discussion
+### Import ssh-key from Github Issue
 echo "THE KEY CONTENT" >> /home/rvb/.ssh/authorized_keys
